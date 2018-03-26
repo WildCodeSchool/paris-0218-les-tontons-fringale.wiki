@@ -6,14 +6,15 @@
 * Etablissements ajoutés à la base
 
 # Restaurant
-* Nom du restau (obligatoire)
-* Adresse (obligatoire)
-* Type (obligatoire)
+* Nom du restau
+* Adresse
+* Type
 * Photo
 * Ambiance 
 * Budget 
 * Description
-* À emporter ?
-* Accepte la carte ? Si oui à partir de combien ? 
-* Propose un menu végétarien ? 
+* À emporter ? True / false
+* Accepte la carte ? True / false
+* Montant minimum CB
+* Propose un menu végétarien ? True / false
 
