@@ -1,6 +1,5 @@
 # User
 * Adresse email
-* Photo
 * Pseudonyme
 * Etablissements likés
 * Etablissements ajoutés à la base
